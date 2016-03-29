@@ -4,3 +4,6 @@
 4. To edit the help open up Microsoft.Xrm.Data.PowerShell.Help.pshproj using the PS Cmdlet Help editor 
 5. Once completing your edits, export the help XML to: Microsoft.Xrm.Data.PowerShell.Help.xml within the repo 
 6. once you re-load the module (Import-Module Microsoft.Xrm.Data.PowerShell -verbose -force) you should now see your help xml edits. 
+
+
+Note: Please do not edit the Help xml directly at this time as we'd like to continue to use the Cmdlet help editor to generate the xml. 
